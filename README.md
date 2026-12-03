@@ -74,7 +74,7 @@ I like the part of making things that does not fit neatly into a ticket: visual 
 ---
 
 <!-- profile:joke:start -->
-> “The best architecture diagram is the one production still agrees with.”
+> “It works on my machine. So we are shipping my machine.”
 <!-- profile:joke:end -->
 
 <!-- profile:links:start -->
