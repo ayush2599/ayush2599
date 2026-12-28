@@ -39,7 +39,7 @@ My work sits where application development, cloud architecture, data engineering
 ### `> recent_activity --limit 5`
 
 <!--START_SECTION:activity-->
-_This section fills itself after the “Update profile” Action runs._
+1. 🎉 Merged PR [#2](https://github.com/ayush2599/theartsdiary/pull/2) in [ayush2599/theartsdiary](https://github.com/ayush2599/theartsdiary)
 <!--END_SECTION:activity-->
 
 <details>
